@@ -1,2 +1,4 @@
-# coffee-shop-website-design-main
-A beautiful, modern, and responsive coffee shop website design showcasing delicious coffee blends, pastries, and a cosy atmosphere. Includes a complete coffee menu, pastry section, location map, and contact form. Fully responsive and works on all devices.
+# Responsive Coffee Shop Website Design
+### This design is inspired by the work of [Mr. Web Designer](https://www.youtube.com/@MrWebDesignerAnas). Click [here](https://youtu.be/52sKmRsk7xU) to watch the video.
+
+![preview img](/preview.png)
